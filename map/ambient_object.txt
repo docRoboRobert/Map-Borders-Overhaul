@@ -1623,6 +1623,16 @@ type={
 		name="Seagulls_english_channel"
 		hidden_on_start=no
 		position={
+			2706.000 9.700 1221.000 
+		}
+		rotation={
+			0.000 45.000 0.000 
+		}
+	}
+	object={
+		name="Seagulls_english_channel"
+		hidden_on_start=no
+		position={
 			1747.000 9.300 153.000 
 		}
 		rotation={
@@ -2333,6 +2343,36 @@ type={
 	use_animation=no
 	scale=0.400000
 	time_duration=300.000000
+	object={
+		name="Seagulls_english_channel"
+		hidden_on_start=no
+		position={
+			3555.000 0.100 1028.000 
+		}
+		rotation={
+			0.000 50.000 0.000 
+		}
+	}
+	object={
+		name="Seagulls_english_channel"
+		hidden_on_start=no
+		position={
+			3527.000 0.100 1075.000 
+		}
+		rotation={
+			0.000 70.000 0.000 
+		}
+	}
+	object={
+		name="Seagulls_english_channel"
+		hidden_on_start=no
+		position={
+			3524.000 0.100 1078.000 
+		}
+		rotation={
+			0.000 20.000 0.000 
+		}
+	}
 	object={
 		name="Seagulls_english_channel"
 		hidden_on_start=no
